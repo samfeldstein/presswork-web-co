@@ -32,7 +32,7 @@ The Worker (`worker/`) answers only `/contact`; everything else is served as sta
 
 ## Performance and accessibility
 
-On the live site, mobile, PageSpeed Insights scores accessibility, best practices, and SEO at 100 on every page, and performance between 94 and 100 depending on the run (`lighthouse.mjs` and `pagespeed.mjs` score every page from the command line). Before launch I also ran the W3C and schema.org validators, WAVE, a keyboard-only pass, a VoiceOver pass, Firefox profiles (where I found and fixed animation costs that Chrome hides), and a real phone. The performance rules that came out of that work are in the stack write-up below.
+On the live site, mobile, PageSpeed Insights scores accessibility, best practices, and SEO at 100 on every page, and performance between 94 and 100 depending on the run (`lighthouse.mjs` and `pagespeed.mjs` score every page from the command line, `pagespeed.mjs` all but the 404 page; `pagespeed.mjs` is a thin wrapper around the `pagespeed-live.mjs` script in my static-site-stack skill, which isn't in this repo). Before launch I also ran the W3C and schema.org validators, WAVE, a keyboard-only pass, a VoiceOver pass, Firefox profiles (where I found and fixed animation costs that Chrome hides), and a real phone. The performance rules that came out of that work are in the stack write-up below.
 
 ## Further reading
 
