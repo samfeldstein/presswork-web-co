@@ -11,7 +11,7 @@
     "dev": "wrangler dev",
     "dev:phone": "wrangler dev --ip 0.0.0.0",
     "lighthouse": "node lighthouse.mjs",
-    "pagespeed": "node --env-file-if-exists=.env pagespeed.mjs"
+    "pagespeed": "node pagespeed.mjs"
   },
   "dependencies": {
     "wrangler": "^4.144.0"
